@@ -1,0 +1,7 @@
+services:
+  partners-aipowered:
+    image: workshumon/partners-aipowered:latest
+    container_name: partners-aipowered
+    ports:
+      - "7010:80"
+    restart: unless-stopped
